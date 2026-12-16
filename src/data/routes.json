@@ -1,0 +1,44 @@
+[
+  {
+    "path": "",
+    "title": "Home",
+    "description": null,
+    "contentApproved": false
+  },
+  {
+    "path": "gameplay/",
+    "title": "Gameplay",
+    "description": null,
+    "contentApproved": false
+  },
+  {
+    "path": "worlds/",
+    "title": "Worlds",
+    "description": null,
+    "contentApproved": false
+  },
+  {
+    "path": "gallery/",
+    "title": "Gallery",
+    "description": null,
+    "contentApproved": false
+  },
+  {
+    "path": "press/",
+    "title": "Press kit",
+    "description": null,
+    "contentApproved": false
+  },
+  {
+    "path": "privacy/",
+    "title": "Privacy",
+    "description": null,
+    "contentApproved": false
+  },
+  {
+    "path": "support/",
+    "title": "Support",
+    "description": null,
+    "contentApproved": false
+  }
+]

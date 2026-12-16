@@ -1,0 +1,14 @@
+import fs from 'node:fs';import assert from 'node:assert/strict';import {releasePresentation} from '../src/data/release.mjs';
+const config=JSON.parse(fs.readFileSync('src/data/site.config.json')),mode=process.env.SITE_MODE==='production';
+assert.equal(config.productKey,'cursed-gem-mosaics');assert.equal(config.applicationId,'com.velvetandpixel.cursedgemmosaics');assert.equal(config.origin,'https://gildedgemmosaics.velvetandpixel.com');assert.equal(releasePresentation(config).downloadUrl,config.availability.state==='prelaunch'?null:config.availability.googlePlayUrl);
+const missing=structuredClone(config);missing.availability.state='released';assert.throws(()=>releasePresentation(missing));
+const released=structuredClone(missing);released.availability.verification={httpStatus:200,finalUrl:released.availability.googlePlayUrl,checkedAt:'2026-12-15'};assert.equal(releasePresentation(released).downloadUrl,released.availability.googlePlayUrl);released.availability.googlePlayUrl='https://play.google.com/store/apps/details?id=wrong.package';assert.throws(()=>releasePresentation(released));
+const badDate=structuredClone(config);badDate.availability.state='released';badDate.availability.verification={httpStatus:200,finalUrl:badDate.availability.googlePlayUrl,checkedAt:'2026-02-31'};assert.throws(()=>releasePresentation(badDate));
+const walk=p=>fs.readdirSync(p,{withFileTypes:true}).flatMap(e=>e.isDirectory()?walk(p+'/'+e.name):[p+'/'+e.name]);
+const routes=JSON.parse(fs.readFileSync('src/data/routes.json'));
+const files=walk('dist'),pages=files.filter(f=>f.endsWith('.html'));const expected=mode?(config.publication.approved?routes.filter(r=>r.contentApproved).length:0):routes.length;assert.equal(pages.length,expected,'No unapproved public pages');
+for(const page of pages){const text=fs.readFileSync(page,'utf8');if(!mode||!config.publication.approved)assert(text.includes('noindex, nofollow'));assert.equal((text.match(/<h1[ >]/g)||[]).length,1);if(config.availability.state==='prelaunch')assert(!/href="https:\/\/play.google.com/.test(text),'No prelaunch CTA');assert(!/drive.google.com|docs.google.com|<form|<iframe|<video/.test(text));assert(text.includes(config.name));assert(!text.includes('Cursed Gem Mosaics'));}
+if(!mode||!config.publication.approved){assert(fs.readFileSync('dist/robots.txt','utf8').includes('Disallow: /'));assert(!fs.readFileSync('dist/sitemap.xml','utf8').includes('<loc>'));}
+const media=JSON.parse(fs.readFileSync('src/data/shared-media-manifest.json'));for(const a of media.assets){assert(/^https:\/\/velvetandpixel.com\/email-media\//.test(a.url));assert(a.width&&a.height&&a.bytes&&a.sha256);}
+if(!config.publication.approved)assert.equal(JSON.parse(fs.readFileSync('launch-approval.json')).approved,false);
+console.log('PASS: seven reserved review routes / zero unapproved production pages; centralized prelaunch/released checks, immutable package, registered assets, SEO/robots and launch holds.');

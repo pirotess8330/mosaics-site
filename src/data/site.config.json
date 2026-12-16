@@ -1,0 +1,40 @@
+{
+  "schemaVersion": 1,
+  "productKey": "cursed-gem-mosaics",
+  "name": "Gilded Gem Mosaics",
+  "developer": "Velvet & Pixel",
+  "origin": "https://gildedgemmosaics.velvetandpixel.com",
+  "applicationId": "com.velvetandpixel.cursedgemmosaics",
+  "metadataDescription": null,
+  "repository": null,
+  "publication": {
+    "approved": false,
+    "designApproved": false,
+    "policiesApproved": false,
+    "repositoryConfirmed": false
+  },
+  "availability": {
+    "state": "prelaunch",
+    "googlePlayUrl": "https://play.google.com/store/apps/details?id=com.velvetandpixel.cursedgemmosaics",
+    "verification": null
+  },
+  "links": {
+    "studio": "https://velvetandpixel.com/",
+    "portfolio": "https://velvetandpixel.com/apps/cursed-gem-mosaics/",
+    "existingPrivacy": "https://velvetandpixel.com/privacy/cursed-gem-mosaics/",
+    "studioContact": "mailto:velvetandpixel@gmail.com"
+  },
+  "support": {
+    "email": null,
+    "studioFallback": "velvetandpixel@gmail.com"
+  },
+  "media": {
+    "appIcon": "ggm-app-icon-v1",
+    "hero": null,
+    "wordmark": null,
+    "socialImage": null
+  },
+  "press": {
+    "downloadAssetIds": []
+  }
+}

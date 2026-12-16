@@ -1,0 +1,6 @@
+---
+import {config} from '../data/site';
+import {asset} from '../data/media';
+const downloads=config.press.downloadAssetIds.map(id=>asset(id));
+---
+{downloads.length>0&&<section aria-label="Approved press images"><ul>{downloads.map(image=>image&&<li><a href={image.url} download>{image.alt} — {image.width} × {image.height}, {image.mimeType}, {image.bytes} bytes</a></li>)}</ul></section>}

@@ -1,0 +1,6 @@
+---
+import {availability} from '../data/site';
+import {asset} from '../data/media';
+const badge=asset('google-play-badge')!;
+---
+{availability.downloadUrl ? <a href={availability.downloadUrl}><img src={badge.url} alt="Get it on Google Play" width="160" height={Math.round(160*badge.height/badge.width)}/></a> : <span>{availability.label}</span>}

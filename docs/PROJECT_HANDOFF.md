@@ -1,0 +1,19 @@
+# Gilded Gem Mosaics website — infrastructure handoff
+
+Status: IMPLEMENTED/LOCALLY TESTED, not approved or published. Dedicated local checkout `/workspace/gilded-gem-mosaics-website`; remote repository not created or bound. The separate private game repository is unchanged. Canonical intended origin is https://gildedgemmosaics.velvetandpixel.com/.
+
+Node24 / Astro7.4.5 / TypeScript. Reused existing VP static architecture and exact-inventory/manual Pages convention. No extra runtime/hosting service, CI screenshot job, framework or generated artwork. Marketing HQ owns the complete visual design. Private routing screens are integration documentation, not a homepage proposal.
+
+Reserved routes: home,gameplay,worlds,gallery,press,privacy,support. Central route/content approval controls and per-route metadata slots; canonical,OpenGraph,Twitter,WebSite schema and favicon infrastructure. No invented social asset URL; image tags await registered approved media. Press image links use shared asset IDs; PDF directory reserved, no placeholder PDF. Final privacy/support content is absent pending confirmation.
+
+Availability: configurable prelaunch/released state, immutable applicationId com.velvetandpixel.cursedgemmosaics; known Play URL is not release evidence. Verified public destination/date/HTTP200 required for released display; official shared Play badge reused. Synthetic tests exercise both states without marking the game released. All content/publication flags false. Production emits no pending pages, empty sitemap and disallow robots. Manual launch check intentionally rejects this candidate.
+
+Existing shared media library extended with one media-only entry under stable cursed-gem-mosaics key. Canonical icon URL already anonymously verified200,image/png;512x512,483066bytes,SHA25646999811c6d657bcd510fb6b00e01fd8f17e336eaa8a4dd496cf086a4e4ea994. Existing images/URLs preserved;no copies of shared studio/Play/service artwork. Filtered manifest,URL list andusage documentation staged in the central repository;not claimed live. Offline filtered snapshot is derived from that same source,not a second authority. New website destination registered awaiting-publication;existing verified studio app page remains fallback.
+
+Portfolio audit: current visible names/metadata alreadyGilded; legacy internal slug/routes intentionally preserved. Banner visiblyCursed and remains a specific MarketingHQ replacement dependency. Current central copy30correctedto75using current game handoff;historical0.64media clearly labeled. Existing privacy text has chapel/window terminology and no-purchase-server claims inconsistent with current game handoff;requires GameCodex/Marketing reconciliation,no unilateral policy rewrite.
+
+Validation: Astro16files zero diagnostics;review7routes,production0pending pages;root and retained-base build/static checks pass.28private route/viewport cases360/390/768/1440 and4automated accessibility scans pass. Actual Gothic review server all9theme selection/upright/URL/persistence checks pass.187centralmedia bytes/signatures/hashes/sharedreferences and private exporter/security checks pass; Mosaics remains media-only/unregistered for campaign export. No emails or Play changes.
+
+External status: requested hostname did not resolve;HTTPSnotverified. Existing studio privacy and approved icon endpoints returnanonymousHTTPS200. New remote website repository,Pages source/customdomain,DNS,certificate and EnforceHTTPSsetup remain pending confirmation/approval;no external setup was changed.
+
+Next: MarketingHQ design/source and replacement portfolio banner;approved branded wordmark/social/current captures/pressfiles;GameCodex-reviewed privacy/support/app contact;repository/Pages/DNS/HTTPSconfiguration;exact approved inventory and explicit owner publication authorization. See README for integration and publication steps. Do not publicize the unverified new domain in outreach.
