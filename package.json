@@ -11,7 +11,8 @@
     "build": "astro build",
     "check": "astro check",
     "test": "node scripts/test-site.mjs",
-    "preview": "astro preview --host 0.0.0.0"
+    "preview": "astro preview --host 0.0.0.0",
+    "test:browser": "node scripts/browser-qa.mjs"
   },
   "dependencies": {
     "astro": "7.4.5"

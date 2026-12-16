@@ -20,3 +20,14 @@ No extra design/features proposed. Marketing owns creative direction. Release-st
 ## Decision log
 
 Owner requested infrastructure only and prohibited independent homepage design/artwork. Reused VP Astro/Node24 and manual Pages architecture. Kept stable cursed-gem-mosaics identity/historical paths. New future origin is gildedgemmosaics.velvetandpixel.com. Pending production output remains empty;existing policy referenced for audit but not copied or certified. Source and evidence are recorded in PROJECT_HANDOFF.
+
+
+## December16 premium exhibition review
+
+CURRENT: Existing infrastructure and release/publication gates preserved; repository confirmed as pirotess8330/mosaics-site. First review implements responsive hero typography/structure, distinct three-world showcases and seven authentic finish exports with accessible selection. Local static/browser evidence is recorded in PROJECT_HANDOFF.
+
+NEXT: Resolve missing separate text-free floral hero source; owner visual review at1440/390. Only after approval continue gameplay introduction, modes, full masterpiece gallery and final download composition. Final privacy/support reconciliation and public release proof remain launch dependencies, not invented claims.
+
+FUTURE: Botanical/Victorian/Vampiric website looks may extend semantic tokens/decorative paths; no theme selector is part of this launch scope.
+
+DECISION: Preserve flattened mockups solely as private references. Do not use the authentic dragon-source hero as a silent substitute for the approved floral design. No public deployment, artwork regeneration, Android changes or outreach.

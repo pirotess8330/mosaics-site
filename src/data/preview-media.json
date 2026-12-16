@@ -1,0 +1,265 @@
+{
+  "version": 1,
+  "assets": [
+    {
+      "id": "enchanted-iris-original",
+      "sourceFilename": "enchanted-iris-original.png",
+      "sourceSha256": "ceb8dc89e04ac7726aedf26e51952e9f6ae1cb46c129707b28354e3e4abf0c09",
+      "sourceDimensions": [
+        1254,
+        1254
+      ],
+      "classification": "Authentic game renderer export; private website placement review only",
+      "derivatives": [
+        {
+          "path": "/assets/game/enchanted-iris-original-v1-480.webp",
+          "width": 480,
+          "height": 480,
+          "bytes": 120162,
+          "sha256": "5f103c406a3ce51cc678ff171a5bda715b56ae71ce0e9431a73bf8ba075f6ac2"
+        },
+        {
+          "path": "/assets/game/enchanted-iris-original-v1-960.webp",
+          "width": 960,
+          "height": 960,
+          "bytes": 399756,
+          "sha256": "45c3457a8d54c00e47ea375a1986a264d0c88e3e8686d9877f39e83ca11ea440"
+        }
+      ]
+    },
+    {
+      "id": "royal-perfume-flacon-original",
+      "sourceFilename": "royal-perfume-flacon-original.png",
+      "sourceSha256": "30a4b07dabc450091dcb1b949ce2bbf89d31c7a878c215bfc7f8d933d5717ce5",
+      "sourceDimensions": [
+        1254,
+        1254
+      ],
+      "classification": "Authentic game renderer export; private website placement review only",
+      "derivatives": [
+        {
+          "path": "/assets/game/royal-perfume-flacon-original-v1-480.webp",
+          "width": 480,
+          "height": 480,
+          "bytes": 103692,
+          "sha256": "fca7a3b3c1746558ff1d72ec5debd2e4b19e214cf02914fe1bad6b6770a650bb"
+        },
+        {
+          "path": "/assets/game/royal-perfume-flacon-original-v1-960.webp",
+          "width": 960,
+          "height": 960,
+          "bytes": 361072,
+          "sha256": "b7d26ac65554198bfb20c8c3a39112869a992939a379a4e3811253657a338ba3"
+        }
+      ]
+    },
+    {
+      "id": "deaths-head-moth-original",
+      "sourceFilename": "deaths-head-moth-original.png",
+      "sourceSha256": "3eb8991b2abd7b5c3747d37acfb5106f8f81d5df149625449281ac1cdc1dbfab",
+      "sourceDimensions": [
+        1254,
+        1254
+      ],
+      "classification": "Authentic game renderer export; private website placement review only",
+      "derivatives": [
+        {
+          "path": "/assets/game/deaths-head-moth-original-v1-480.webp",
+          "width": 480,
+          "height": 480,
+          "bytes": 124820,
+          "sha256": "0be203a28a5cc1f0893b6c555280afcccbd379aad4ec7719235909ef7404eff1"
+        },
+        {
+          "path": "/assets/game/deaths-head-moth-original-v1-960.webp",
+          "width": 960,
+          "height": 960,
+          "bytes": 402296,
+          "sha256": "2f038539d355583c2902b08e6a732429346b79e8c630930edd4049d11d8c59e8"
+        }
+      ]
+    },
+    {
+      "id": "moonlit-dragon",
+      "sourceFilename": "moonlit-dragon.png",
+      "sourceSha256": "d4de3284225bb29b4a824771ad942243492df0ef09e44764d3f31e13bf0e0eb0",
+      "sourceDimensions": [
+        1254,
+        1254
+      ],
+      "classification": "Authentic game renderer export; private website placement review only",
+      "derivatives": [
+        {
+          "path": "/assets/game/moonlit-dragon-v1-480.webp",
+          "width": 480,
+          "height": 480,
+          "bytes": 131562,
+          "sha256": "fe99022a893616d687f1c023dd97cbe79c7435b5b6f6232474d17ae4ec39c751"
+        },
+        {
+          "path": "/assets/game/moonlit-dragon-v1-960.webp",
+          "width": 960,
+          "height": 960,
+          "bytes": 466860,
+          "sha256": "616d2201ae880aecf8ffb960c18eac2aaefc4f80942bae8d3057e13ba1f951af"
+        }
+      ]
+    },
+    {
+      "id": "moonlit-dragon-smoke",
+      "sourceFilename": "moonlit-dragon-smoke.png",
+      "sourceSha256": "c52ba99b84cc33bdd771c54d1775cc5e12de3710fae32311a65dbb2cbf9b8c00",
+      "sourceDimensions": [
+        1254,
+        1254
+      ],
+      "classification": "Authentic game renderer export; private website placement review only",
+      "derivatives": [
+        {
+          "path": "/assets/game/moonlit-dragon-smoke-v1-480.webp",
+          "width": 480,
+          "height": 480,
+          "bytes": 127714,
+          "sha256": "0adada270fe5fe172d2d312595020a8f4fcc3a6e5602d9ca10ff411656ae4298"
+        },
+        {
+          "path": "/assets/game/moonlit-dragon-smoke-v1-960.webp",
+          "width": 960,
+          "height": 960,
+          "bytes": 443016,
+          "sha256": "68916593361a804e90182a182ee91ce5d0afe3c822a416b3efcdc6a3c849da4b"
+        }
+      ]
+    },
+    {
+      "id": "moonlit-dragon-liquid",
+      "sourceFilename": "moonlit-dragon-liquid.png",
+      "sourceSha256": "6e2e851184fdc25e26d4a0301ca9d45cbfd7cf972bdd16cc6a8c2c35e4ec412c",
+      "sourceDimensions": [
+        1254,
+        1254
+      ],
+      "classification": "Authentic game renderer export; private website placement review only",
+      "derivatives": [
+        {
+          "path": "/assets/game/moonlit-dragon-liquid-v1-480.webp",
+          "width": 480,
+          "height": 480,
+          "bytes": 128238,
+          "sha256": "6c9fda4f0eca6668e09c9352cb5eebbd69234fea021ced4997476593ff40abb8"
+        },
+        {
+          "path": "/assets/game/moonlit-dragon-liquid-v1-960.webp",
+          "width": 960,
+          "height": 960,
+          "bytes": 456622,
+          "sha256": "079cade822ed03ecdbeb0bf5abe705b9e33ec115ead4b9e348b051097976b486"
+        }
+      ]
+    },
+    {
+      "id": "moonlit-dragon-swirling",
+      "sourceFilename": "moonlit-dragon-swirling.png",
+      "sourceSha256": "374eb096e4d0484dea3f0cad0a096865f74be956dfdff9a40f99fa682689b467",
+      "sourceDimensions": [
+        1254,
+        1254
+      ],
+      "classification": "Authentic game renderer export; private website placement review only",
+      "derivatives": [
+        {
+          "path": "/assets/game/moonlit-dragon-swirling-v1-480.webp",
+          "width": 480,
+          "height": 480,
+          "bytes": 130110,
+          "sha256": "04c30860f2123e599b0b5406d25f58d6f3f5a2ff866ba6b50e35c6c480166871"
+        },
+        {
+          "path": "/assets/game/moonlit-dragon-swirling-v1-960.webp",
+          "width": 960,
+          "height": 960,
+          "bytes": 463958,
+          "sha256": "f22e99e71e2e43e472e871c672d336ac87d791f065511ce9e1f2140374994f4e"
+        }
+      ]
+    },
+    {
+      "id": "moonlit-dragon-specimen",
+      "sourceFilename": "moonlit-dragon-specimen.png",
+      "sourceSha256": "8f7aafaba19c29d3c17b0efdb73a3421fddce58c78754ab99a1a122728e0d733",
+      "sourceDimensions": [
+        1254,
+        1254
+      ],
+      "classification": "Authentic game renderer export; private website placement review only",
+      "derivatives": [
+        {
+          "path": "/assets/game/moonlit-dragon-specimen-v1-480.webp",
+          "width": 480,
+          "height": 480,
+          "bytes": 128900,
+          "sha256": "0b007485a1e1fa419a1391150f2b53175c48fc2c937f7d02c5915323bdf51eb5"
+        },
+        {
+          "path": "/assets/game/moonlit-dragon-specimen-v1-960.webp",
+          "width": 960,
+          "height": 960,
+          "bytes": 454972,
+          "sha256": "4dc2120858ffaadcea73b7aa03866ffcc362aca507f55b47ce7cb646b3878d50"
+        }
+      ]
+    },
+    {
+      "id": "moonlit-dragon-agate",
+      "sourceFilename": "moonlit-dragon-agate.png",
+      "sourceSha256": "129c6668002b77d3cd70e30a60f4c998f54310c60440180124d00d4a6cde76bf",
+      "sourceDimensions": [
+        1254,
+        1254
+      ],
+      "classification": "Authentic game renderer export; private website placement review only",
+      "derivatives": [
+        {
+          "path": "/assets/game/moonlit-dragon-agate-v1-480.webp",
+          "width": 480,
+          "height": 480,
+          "bytes": 126534,
+          "sha256": "31a80699e6393aac8b891509f8d8fd4ae7995c765a345e1b70fdac786481b532"
+        },
+        {
+          "path": "/assets/game/moonlit-dragon-agate-v1-960.webp",
+          "width": 960,
+          "height": 960,
+          "bytes": 455062,
+          "sha256": "7116f86b7789dc76f2cb81c5edae369bf24f87c45fff2fecc957e04f9b374571"
+        }
+      ]
+    },
+    {
+      "id": "moonlit-dragon-foil",
+      "sourceFilename": "moonlit-dragon-foil.png",
+      "sourceSha256": "c155f92468b904ebfdb7ad220a7c9a18f6086d9b667c028b887d521696bd8de3",
+      "sourceDimensions": [
+        1254,
+        1254
+      ],
+      "classification": "Authentic game renderer export; private website placement review only",
+      "derivatives": [
+        {
+          "path": "/assets/game/moonlit-dragon-foil-v1-480.webp",
+          "width": 480,
+          "height": 480,
+          "bytes": 130164,
+          "sha256": "f1381cb5afc34fd38c4fc1922b770d21c7c121c5186a67a51dd873ff190d7703"
+        },
+        {
+          "path": "/assets/game/moonlit-dragon-foil-v1-960.webp",
+          "width": 960,
+          "height": 960,
+          "bytes": 466852,
+          "sha256": "bed281aa2b6b89352375ed28ed3123152796dde8d90d94e95d13f7aebaa864a5"
+        }
+      ]
+    }
+  ]
+}

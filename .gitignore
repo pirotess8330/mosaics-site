@@ -3,3 +3,5 @@ dist/
 .astro/
 .internal/
 .env*
+# Private review media stays in the owner-only preview until approved for public hosting.
+public/assets/game/*-v1-*.webp

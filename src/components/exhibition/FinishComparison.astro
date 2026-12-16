@@ -1,0 +1,20 @@
+---
+import {finishes,art} from '../../data/exhibition';
+import Artwork from './Artwork.astro';
+---
+<section class="finish-exhibition" id="finishes" aria-labelledby="finish-heading" data-finish-comparison>
+ <div class="finish-heading"><p class="eyebrow">The same artwork. A different light.</p><h2 id="finish-heading">Seven extraordinary<br/><em>gem finishes.</em></h2><p>Explore the Moonlit Dragon in seven authentic finishes. Choose a material to see the original game renderer’s artwork.</p></div>
+ <figure class="finish-art" aria-busy="false">
+  <Artwork id="moonlit-dragon" alt="Moonlit Dragon mosaic in Original Glass" sizes="(max-width:760px) 92vw, 680px"/>
+  <figcaption><span>Moonlit Dragon</span><strong data-finish-label>Original Glass</strong></figcaption>
+ </figure>
+ <div class="finish-controls"><div class="finish-choices" role="group" aria-label="Gem finish">{finishes.map((finish,i)=>{const a=art(finish.art);return <button type="button" data-finish={finish.id} data-src={a.src} data-srcset={a.srcset} data-name={finish.name} aria-pressed={i===0?'true':'false'}><span class:list={['material-swatch',finish.id]} aria-hidden="true"></span><span>{finish.name}</span></button>})}</div><p class="finish-status" role="status" aria-live="polite">Original Glass selected.</p><p class="fineprint">Finish comparison is a website artwork preview. Optional game content and purchase details will be identified in the final release copy.</p></div>
+ <noscript><p>Enable JavaScript to compare finishes. The original Moonlit Dragon artwork remains visible above.</p></noscript>
+</section>
+<script>
+ const root=document.querySelector<HTMLElement>('[data-finish-comparison]');
+ if(root){const image=root.querySelector<HTMLImageElement>('.finish-art img')!,figure=root.querySelector<HTMLElement>('figure')!,status=root.querySelector<HTMLElement>('[role="status"]')!,label=root.querySelector<HTMLElement>('[data-finish-label]')!;let request=0;
+ const buttons=[...root.querySelectorAll<HTMLButtonElement>('[data-finish]')];
+ const select=async(button:HTMLButtonElement)=>{const token=++request;figure.setAttribute('aria-busy','true');status.textContent='Loading '+button.dataset.name+'…';const preload=new Image();preload.sizes=image.sizes;preload.srcset=button.dataset.srcset!;preload.src=button.dataset.src!;try{await preload.decode();if(token!==request)return;image.srcset=button.dataset.srcset!;image.src=button.dataset.src!;image.alt='Moonlit Dragon mosaic in '+button.dataset.name;label.textContent=button.dataset.name!;buttons.forEach(b=>b.setAttribute('aria-pressed',String(b===button)));status.textContent=button.dataset.name+' selected.';}catch{if(token===request)status.textContent='This artwork could not load. Please try again.';}finally{if(token===request)figure.setAttribute('aria-busy','false');}};
+ buttons.forEach((button,i)=>{button.addEventListener('click',()=>select(button));button.addEventListener('keydown',e=>{let n=i;if(e.key==='ArrowRight'||e.key==='ArrowDown')n=(i+1)%buttons.length;else if(e.key==='ArrowLeft'||e.key==='ArrowUp')n=(i-1+buttons.length)%buttons.length;else if(e.key==='Home')n=0;else if(e.key==='End')n=buttons.length-1;else return;e.preventDefault();buttons[n].focus();select(buttons[n]);});});}
+</script>

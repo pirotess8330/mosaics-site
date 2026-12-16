@@ -1,14 +1,16 @@
 ---
 import Layout from '../layouts/Document.astro';
 import MarketingContent from '../components/MarketingContent.astro';
+import PremiumPreview from '../components/exhibition/PremiumPreview.astro';
 import Availability from '../components/Availability.astro';
 import PressDownloads from '../components/PressDownloads.astro';
 import {config,visibleRoutes,url} from '../data/site';
 export function getStaticPaths(){return visibleRoutes().map(route=>({params:{page:route.path||undefined},props:{route}}))}
 const {route}=Astro.props;
+const premium=route.path==='';
 ---
-<Layout title={route.title} description={route.description||config.metadataDescription||`Unpublished ${route.title} infrastructure review for Gilded Gem Mosaics.`}>
-{!route.contentApproved ? <>
+<Layout exhibition={premium} title={premium?'Beauty, one gem at a time.':route.title} description={route.description||config.metadataDescription||`Unpublished ${route.title} infrastructure review for Gilded Gem Mosaics.`}>
+{premium ? <PremiumPreview/> : !route.contentApproved ? <>
 <h1>{config.name}: {route.title} infrastructure</h1>
 <p>This reserved route is ready for Marketing HQ’s approved content. It is excluded from production output until content approval.</p>
 <p>Canonical destination: <code>{config.origin+url(route.path)}</code></p>

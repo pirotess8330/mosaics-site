@@ -43,3 +43,10 @@ Reuse GitHub Actions Pages, the existing Node24 checks and one manual launch wor
 DNS is not configured/verified in this pass. When authorized, configure `gildedgemmosaics` as a CNAME to the verified Pages host for the confirmed repository/account (existing VP convention pirotess8330.github.io), set the identical custom domain in repository Pages settings, wait for the certificate and enable Enforce HTTPS. The CNAME file here is preparation, not proof of DNS or certificate provisioning. Verify all final routes, asset/PDF URLs, metadata, MIME and anonymous HTTPS access after approved deployment.
 
 See docs/PROJECT_HANDOFF.md, docs/RELEASE_ROADMAP.md and docs/PORTFOLIO_AUDIT.md for readiness, source evidence and remaining dependencies. Do not publish the new website or promote its URL in campaigns until verified live.
+
+
+## Premium implementation review
+
+Repository confirmed by owner: https://github.com/pirotess8330/mosaics-site. `src/components/exhibition/` implements the bounded first visual review on the existing root review route; all public route approval and release gates remain false. `src/data/exhibition.ts` owns a single look and the world/finish configuration. The actual renderer exports and their versioned derivative checksums are in `src/data/preview-media.json`. Unapproved game derivatives stay out of public Git history; the private review snapshot includes the verified local copies.
+
+`npm run test:browser` runs the existing Playwright/Axe dependencies against `QA_ORIGIN` and saves requested desktop/mobile captures in `QA_OUTPUT`. No extra runtime dependency is introduced. Existing check/build/static tests remain primary CI; production still excludes all unapproved routes. See docs/PREMIUM_REVIEW.md before treating the hero as final: the separate text-free purple-lily background has not been delivered.

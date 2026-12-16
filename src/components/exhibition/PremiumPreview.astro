@@ -1,0 +1,30 @@
+---
+import {config,url,availability} from '../../data/site';
+import {worlds,exhibition} from '../../data/exhibition';
+import Artwork from './Artwork.astro';
+import FinishComparison from './FinishComparison.astro';
+import '../../styles/exhibition.css';
+---
+<div class="exhibition" data-look={exhibition.id}>
+ <header class="exhibition-header"><a href={config.links.studio} class="publisher" aria-label="Velvet & Pixel studio website"><img src={url('assets/branding/velvet-and-pixel-wordmark.png')} width="788" height="224" alt="Velvet & Pixel"/></a><nav class="desktop-links" aria-label="Main navigation"><a href="#game">Game</a><a href="#worlds">Worlds</a><a href="#finishes">Gem finishes</a></nav><button type="button" class="menu-toggle" aria-expanded="false" aria-controls="exhibition-menu">Menu<span aria-hidden="true" class="menu-lines"></span></button></header>
+ <dialog id="exhibition-menu" aria-label="Website menu"><button type="button" class="close-menu">Close menu</button><nav aria-label="Mobile navigation"><a href="#game">Game</a><a href="#worlds">Worlds</a><a href="#finishes">Gem finishes</a></nav><p>Gilded Gem Mosaics</p><span>Beauty, one gem at a time.</span></dialog>
+ <section class="floral-hero pending-art" id="game" aria-labelledby="game-title">
+  <div class="hero-atmosphere" aria-hidden="true"></div>
+  <div class="hero-copy"><p class="eyebrow">A Velvet &amp; Pixel game</p><h1 id="game-title"><span>Gilded Gem</span><span>Mosaics</span></h1><p class="hero-tagline">Beauty, one gem at a time.</p><p class="hero-description">Place luminous gemstones.<br/>Create a little extraordinary.</p><div class="hero-actions">{availability.downloadUrl?<a class="gold-button" href={availability.downloadUrl}>Get it on Google Play</a>:<p class="availability">{availability.label}</p>}<a class="explore-link" href="#worlds">Explore the worlds</a></div></div>
+  <aside class="art-dependency" aria-label="Private design review dependency"><strong>Floral hero artwork pending</strong><span>The separate, text-free purple-lily and gold-vine background has not been supplied. Live typography and responsive placement are prepared; this review does not substitute a flattened mockup.</span></aside>
+ </section>
+ <div class="exhibition-divider" aria-hidden="true"><span></span></div>
+ <section class="worlds-introduction" id="worlds" aria-labelledby="worlds-heading"><p class="eyebrow">A collection of beautiful escapes</p><h2 id="worlds-heading">Explore three<br/><em>beautiful worlds.</em></h2><p>Organic wonder. Ornate elegance. Dark romance. <br/>Discover a different kind of beauty in every collection.</p></section>
+ <div class="world-exhibitions">{worlds.map((world)=><section class:list={['world-scene',world.id]} aria-labelledby={`${world.id}-heading`}>
+  <div class="world-atmosphere" aria-hidden="true"></div><div class="world-copy"><p class="eyebrow">{world.name}</p><h3 id={`${world.id}-heading`}>{world.title}</h3><p>{world.copy}</p><span class="exhibit-caption">From the {world.name} collection</span></div>
+  <figure class="world-art"><Artwork id={world.art} alt={world.alt}/><figcaption>{world.piece}<span>Authentic completed mosaic</span></figcaption></figure>
+ </section>)}</div>
+ <div class="exhibition-divider" aria-hidden="true"><span></span></div>
+ <FinishComparison/>
+ <aside class="review-boundary"><p class="eyebrow">Private visual review</p><p>This first pass covers the hero structure, three worlds and finish comparison. Gameplay storytelling, modes, the full gallery and final download section follow visual approval. No trailer or install action is enabled before verification.</p></aside>
+ <footer class="exhibition-footer"><a href={config.links.studio}><img src={url('assets/branding/velvet-and-pixel-wordmark.png')} width="788" height="224" alt="Velvet & Pixel"/></a><p>Beauty, one gem at a time.</p><nav aria-label="Information"><a href={url('support/')}>Support</a><a href={url('privacy/')}>Privacy</a><a href={url('press/')}>Press resources</a></nav><small>© {new Date().getUTCFullYear()} Velvet &amp; Pixel</small></footer>
+</div>
+<script>
+ const toggle=document.querySelector<HTMLButtonElement>('.menu-toggle'),menu=document.querySelector<HTMLDialogElement>('#exhibition-menu');
+ if(toggle&&menu){const close=()=>menu.close();toggle.addEventListener('click',()=>{menu.showModal();toggle.setAttribute('aria-expanded','true');document.body.classList.add('menu-open');menu.querySelector<HTMLButtonElement>('button')?.focus();});menu.querySelector('button')?.addEventListener('click',close);menu.querySelectorAll('a').forEach(a=>a.addEventListener('click',close));menu.addEventListener('close',()=>{toggle.setAttribute('aria-expanded','false');document.body.classList.remove('menu-open');toggle.focus();});}
+</script>

@@ -17,3 +17,18 @@ Validation: Astro16files zero diagnostics;review7routes,production0pending pages
 External status: requested hostname did not resolve;HTTPSnotverified. Existing studio privacy and approved icon endpoints returnanonymousHTTPS200. New remote website repository,Pages source/customdomain,DNS,certificate and EnforceHTTPSsetup remain pending confirmation/approval;no external setup was changed.
 
 Next: MarketingHQ design/source and replacement portfolio banner;approved branded wordmark/social/current captures/pressfiles;GameCodex-reviewed privacy/support/app contact;repository/Pages/DNS/HTTPSconfiguration;exact approved inventory and explicit owner publication authorization. See README for integration and publication steps. Do not publicize the unverified new domain in outreach.
+
+
+## Premium website first review — December 16
+
+Owner supplied https://github.com/pirotess8330/mosaics-site and authorized implementation of Marketing HQ’s premium direction. Existing local infrastructure and immutable game identifiers were reused. Current phase: bounded design review; public publication and release availability remain unapproved. Canonical intended domain remains https://gildedgemmosaics.velvetandpixel.com/. Source is maintained on review/premium-exhibition.
+
+Implemented live gold title/tagline and responsive hero structure (separate floral master still missing), three authentic world compositions, real seven-finish Moonlit Dragon comparison, compact accessible menu, prelaunch availability, canonical studio branding and noindex metadata. No theme selector, fake wishlist, registration, purchase or trailer actions. Shared availability, routes and media contracts remain canonical. Core stack remains Node24/Astro7.4.5/TypeScript, static CSS/JavaScript, GitHub Pages production workflow; no backend, analytics or new runtime service. Owner-private Sites snapshot is only a phone-accessible design review host, not another application architecture.
+
+Ten source originals were verified against the supplied manifest SHA256/dimensions, then20 responsive WebP derivatives generated without distorting or replacing artwork. Original masters are unchanged in Drive and private local source storage. Review-only game derivatives are not committed to the public repository. Actual studio PNG source matches canonical central manifest SHA256; supplied SVG master preserves the same lockup proportions.
+
+Local validation:20Astro files zero diagnostics; review production-gate tests and base-path build/tests pass; production emits zero unapproved pages. Browser checks at360/390/768/1024/1440 pass35finish swaps, keyboard selection, responsive navigation and focus return, no overflow/runtime errors, and zero reported Axe violations. Actual desktop/mobile captures exist. See docs/PREMIUM_REVIEW.md for exact supplied filenames and dependencies. These tests do not approve the incomplete hero or final launch policy content.
+
+Next milestone: obtain Marketing’s separate text-free purple-lily/gold-vine hero master, integrate its desktop/mobile production composition, and obtain owner visual approval of this first-pass scope before building the rest of the homepage. App release, billing, Android changes, email and promotional sending are outside this assignment.
+
+Portfolio summary: unreleased art-directed game website using authentic renderer artwork, a lightweight accessible material comparison, responsive exhibition layouts and verified availability controls. Not publicly launched.

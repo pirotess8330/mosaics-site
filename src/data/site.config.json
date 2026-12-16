@@ -5,13 +5,13 @@
   "developer": "Velvet & Pixel",
   "origin": "https://gildedgemmosaics.velvetandpixel.com",
   "applicationId": "com.velvetandpixel.cursedgemmosaics",
-  "metadataDescription": null,
-  "repository": null,
+  "metadataDescription": "Place luminous gemstones and create intricate mosaic art across Botanical, Victorian and Vampiric worlds.",
+  "repository": "https://github.com/pirotess8330/mosaics-site",
   "publication": {
     "approved": false,
     "designApproved": false,
     "policiesApproved": false,
-    "repositoryConfirmed": false
+    "repositoryConfirmed": true
   },
   "availability": {
     "state": "prelaunch",
@@ -36,5 +36,10 @@
   },
   "press": {
     "downloadAssetIds": []
+  },
+  "tagline": "Beauty, one gem at a time.",
+  "trailer": {
+    "url": null,
+    "verifiedAt": null
   }
 }
