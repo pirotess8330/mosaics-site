@@ -1,6 +1,6 @@
 # Gilded Gem Mosaics — website infrastructure
 
-Infrastructure only, not a public homepage design. Marketing HQ supplies the complete visual treatment and approved copy. Nothing has been published.
+Current phase: owner-private premium website design review on the existing infrastructure. Marketing HQ’s supplied references remain the creative authority. The public website has not been published.
 
 Node24, Astro7.4.5, TypeScript and the existing VP static/manual GitHub Pages workflow. `npm ci --ignore-scripts`; `npm run check`; `npm run build`; `npm test`. Use `npm run dev` for the plain private integration screen. No backend, account system, analytics, forms or additional hosting service.
 

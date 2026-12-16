@@ -31,3 +31,8 @@ NEXT: Resolve missing separate text-free floral hero source; owner visual review
 FUTURE: Botanical/Victorian/Vampiric website looks may extend semantic tokens/decorative paths; no theme selector is part of this launch scope.
 
 DECISION: Preserve flattened mockups solely as private references. Do not use the authentic dragon-source hero as a silent substitute for the approved floral design. No public deployment, artwork regeneration, Android changes or outreach.
+
+
+### First review delivery
+
+Source abbeb45 is saved in the owner-supplied repository on review/premium-exhibition; main retains the infrastructure baseline. Owner-private preview version1 deployed successfully from snapshot b4e569acce1674b45f1992d3b25ef5a0bea6faa9. Six-page PDF and two continuous desktop/mobile captures plus the derivative manifest were uploaded individually to the existing marketing structure and verified against Drive byte counts/SHA256/owner-only permissions. No existing source media was replaced. Public site, domain/DNS, app release and install controls remain unapproved. Shared Availability is reused for the future official Google Play badge, not a parallel release CTA implementation. The separate text-free floral hero is still missing; actual preview explicitly discloses it. This is a reviewable partial first pass, not a finished or visually accepted floral homepage.

@@ -32,3 +32,8 @@ Local validation:20Astro files zero diagnostics; review production-gate tests an
 Next milestone: obtain Marketing’s separate text-free purple-lily/gold-vine hero master, integrate its desktop/mobile production composition, and obtain owner visual approval of this first-pass scope before building the rest of the homepage. App release, billing, Android changes, email and promotional sending are outside this assignment.
 
 Portfolio summary: unreleased art-directed game website using authentic renderer artwork, a lightweight accessible material comparison, responsive exhibition layouts and verified availability controls. Not publicly launched.
+
+
+### First review delivery
+
+Source abbeb45 is saved in the owner-supplied repository on review/premium-exhibition; main retains the infrastructure baseline. Owner-private preview version1 deployed successfully from snapshot b4e569acce1674b45f1992d3b25ef5a0bea6faa9. Six-page PDF and two continuous desktop/mobile captures plus the derivative manifest were uploaded individually to the existing marketing structure and verified against Drive byte counts/SHA256/owner-only permissions. No existing source media was replaced. Public site, domain/DNS, app release and install controls remain unapproved. Shared Availability is reused for the future official Google Play badge, not a parallel release CTA implementation. The separate text-free floral hero is still missing; actual preview explicitly discloses it. This is a reviewable partial first pass, not a finished or visually accepted floral homepage.

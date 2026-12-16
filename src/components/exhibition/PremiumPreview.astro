@@ -1,5 +1,6 @@
 ---
-import {config,url,availability} from '../../data/site';
+import {config,url} from '../../data/site';
+import Availability from '../Availability.astro';
 import {worlds,exhibition} from '../../data/exhibition';
 import Artwork from './Artwork.astro';
 import FinishComparison from './FinishComparison.astro';
@@ -10,7 +11,7 @@ import '../../styles/exhibition.css';
  <dialog id="exhibition-menu" aria-label="Website menu"><button type="button" class="close-menu">Close menu</button><nav aria-label="Mobile navigation"><a href="#game">Game</a><a href="#worlds">Worlds</a><a href="#finishes">Gem finishes</a></nav><p>Gilded Gem Mosaics</p><span>Beauty, one gem at a time.</span></dialog>
  <section class="floral-hero pending-art" id="game" aria-labelledby="game-title">
   <div class="hero-atmosphere" aria-hidden="true"></div>
-  <div class="hero-copy"><p class="eyebrow">A Velvet &amp; Pixel game</p><h1 id="game-title"><span>Gilded Gem</span><span>Mosaics</span></h1><p class="hero-tagline">Beauty, one gem at a time.</p><p class="hero-description">Place luminous gemstones.<br/>Create a little extraordinary.</p><div class="hero-actions">{availability.downloadUrl?<a class="gold-button" href={availability.downloadUrl}>Get it on Google Play</a>:<p class="availability">{availability.label}</p>}<a class="explore-link" href="#worlds">Explore the worlds</a></div></div>
+  <div class="hero-copy"><p class="eyebrow">A Velvet &amp; Pixel game</p><h1 id="game-title"><span>Gilded Gem</span><span>Mosaics</span></h1><p class="hero-tagline">Beauty, one gem at a time.</p><p class="hero-description">Place luminous gemstones.<br/>Create a little extraordinary.</p><div class="hero-actions"><div class="availability-slot"><Availability/></div><a class="explore-link" href="#worlds">Explore the worlds</a></div></div>
   <aside class="art-dependency" aria-label="Private design review dependency"><strong>Floral hero artwork pending</strong><span>The separate, text-free purple-lily and gold-vine background has not been supplied. Live typography and responsive placement are prepared; this review does not substitute a flattened mockup.</span></aside>
  </section>
  <div class="exhibition-divider" aria-hidden="true"><span></span></div>
