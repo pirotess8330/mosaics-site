@@ -62,11 +62,11 @@
 /* Phone hero: flowers frame the message instead of occupying a second panel. */
 @media(max-width:760px){
  .floral-hero{min-height:0;padding:34px 20px 32px}
- .hero-atmosphere .hero-floral{width:22vw;max-width:110px;top:238px;bottom:auto;transform:none}
+ .hero-atmosphere .hero-floral{width:30vw;max-width:150px;top:16px;bottom:auto;transform:none}
  .hero-floral.floral-left{left:6px}.hero-floral.floral-right{right:6px}
- .hero-copy .hero-description{max-width:min(200px, calc(56vw - 12px));margin:0 auto 14px}
- .hero-actions .availability-slot>span{font-size:13px;padding:9px 10px}
+ .hero-copy .hero-description{max-width:290px;margin:0 auto 14px}
+ .hero-actions .availability-slot>span{font-size:14px;padding:9px 20px}
  .hero-copy .hero-tagline{font-size:clamp(1.35rem,6.4vw,1.8rem)}
- .hero-copy h1{margin:20px auto}
+ .hero-copy h1{width:68%;margin:32px auto 42px}
  .hero-atmosphere:after{background:radial-gradient(ellipse at 50% 45%,#100a25db,#100a254d 70%),linear-gradient(0deg,#110c24,transparent 35%)}
 }

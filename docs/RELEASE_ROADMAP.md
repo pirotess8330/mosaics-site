@@ -55,3 +55,7 @@ Private interactive preview deployed successfully: https://gilded-gem-mosaics-de
 
 ## Follow-up mobile flower visibility correction
 Owner screenshot showed the negative horizontal offsets clipped the approved floral arrangements. Replaced negative offsets with 6px insets and scaled both full, undistorted layers to 22vw (maximum110px), alongside the supporting copy and above the exploration button. Title and desktop composition preserved. No separate lower artwork panel or fixed mobile hero height. Review only; production/release gates retained.
+
+
+## Mobile floral title composition — rendered correction
+The previous small arrangements beside the availability controls were rejected. Repositioned complete arrangements as larger upper-corner title framing (30vw, 150px maximum, positive6px insets), with the wordmark at68% width and supporting copy/controls below the flowers. No detached lower panel. Actual390px browser capture inspected; existing menu/finish/Axe suite passes. Added geometry regressions requiring full flowers inside the viewport, above supporting copy and a compact phone hero. Unrelated desktop/worlds/media and Coming Soon/publication gates retained.
