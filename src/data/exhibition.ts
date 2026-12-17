@@ -16,4 +16,4 @@ export const finishes=[
 ];
 // One launch look. Future looks may override tokens and approved decoration paths;
 // no visitor theme selector and no alternative game-art recoloring.
-export const exhibition={id:'jeweled-floral',palette:{ink:'#080b23',amethyst:'#241037',gold:'#d9b46b',ivory:'#f8edd6'},hero:{desktop:null,mobile:null,approved:false}};
+export const exhibition={id:'jeweled-floral',palette:{ink:'#080b23',amethyst:'#241037',gold:'#d9b46b',ivory:'#f8edd6'},hero:{background:'mosaic-background',left:'floral-left',right:'floral-right',wordmark:'title-wordmark',artworkApproved:true,executionApproved:false}};

@@ -4,26 +4,26 @@ import Availability from '../Availability.astro';
 import {worlds,exhibition} from '../../data/exhibition';
 import Artwork from './Artwork.astro';
 import FinishComparison from './FinishComparison.astro';
+import Decoration from './Decoration.astro';
 import '../../styles/exhibition.css';
 ---
 <div class="exhibition" data-look={exhibition.id}>
  <header class="exhibition-header"><a href={config.links.studio} class="publisher" aria-label="Velvet & Pixel studio website"><img src={url('assets/branding/velvet-and-pixel-wordmark.png')} width="788" height="224" alt="Velvet & Pixel"/></a><nav class="desktop-links" aria-label="Main navigation"><a href="#game">Game</a><a href="#worlds">Worlds</a><a href="#finishes">Gem finishes</a></nav><button type="button" class="menu-toggle" aria-expanded="false" aria-controls="exhibition-menu">Menu<span aria-hidden="true" class="menu-lines"></span></button></header>
  <dialog id="exhibition-menu" aria-label="Website menu"><button type="button" class="close-menu">Close menu</button><nav aria-label="Mobile navigation"><a href="#game">Game</a><a href="#worlds">Worlds</a><a href="#finishes">Gem finishes</a></nav><p>Gilded Gem Mosaics</p><span>Beauty, one gem at a time.</span></dialog>
- <section class="floral-hero pending-art" id="game" aria-labelledby="game-title">
-  <div class="hero-atmosphere" aria-hidden="true"></div>
-  <div class="hero-copy"><p class="eyebrow">A Velvet &amp; Pixel game</p><h1 id="game-title"><span>Gilded Gem</span><span>Mosaics</span></h1><p class="hero-tagline">Beauty, one gem at a time.</p><p class="hero-description">Place luminous gemstones.<br/>Create a little extraordinary.</p><div class="hero-actions"><div class="availability-slot"><Availability/></div><a class="explore-link" href="#worlds">Explore the worlds</a></div></div>
-  <aside class="art-dependency" aria-label="Private design review dependency"><strong>Floral hero artwork pending</strong><span>The separate, text-free purple-lily and gold-vine background has not been supplied. Live typography and responsive placement are prepared; this review does not substitute a flattened mockup.</span></aside>
+ <section class="floral-hero" id="game" aria-labelledby="game-title">
+  <div class="hero-atmosphere" aria-hidden="true"><Decoration id="mosaic-background" eager/><Decoration id="floral-left" class="hero-floral floral-left" eager sizes="(max-width:760px) 48vw, 32vw"/><Decoration id="floral-right" class="hero-floral floral-right" eager sizes="(max-width:760px) 48vw, 32vw"/></div>
+  <div class="hero-copy"><p class="eyebrow">A Velvet &amp; Pixel game</p><h1 id="game-title"><Decoration id="title-wordmark" alt="Gilded Gem Mosaics" eager sizes="(max-width:760px) 88vw, 560px"/></h1><p class="hero-tagline">Beauty, one gem at a time.</p><p class="hero-description">Place luminous gemstones.<br/>Create a little extraordinary.</p><div class="hero-actions"><div class="availability-slot"><Availability/></div><a class="explore-link ornament-button" href="#worlds"><Decoration id="button-background"/><span>Explore the worlds</span></a></div></div>
  </section>
- <div class="exhibition-divider" aria-hidden="true"><span></span></div>
+ <div class="exhibition-divider" aria-hidden="true"><Decoration id="section-divider" sizes="(max-width:760px) 92vw, 760px"/></div>
  <section class="worlds-introduction" id="worlds" aria-labelledby="worlds-heading"><p class="eyebrow">A collection of beautiful escapes</p><h2 id="worlds-heading">Explore three<br/><em>beautiful worlds.</em></h2><p>Organic wonder. Ornate elegance. Dark romance. <br/>Discover a different kind of beauty in every collection.</p></section>
  <div class="world-exhibitions">{worlds.map((world)=><section class:list={['world-scene',world.id]} aria-labelledby={`${world.id}-heading`}>
   <div class="world-atmosphere" aria-hidden="true"></div><div class="world-copy"><p class="eyebrow">{world.name}</p><h3 id={`${world.id}-heading`}>{world.title}</h3><p>{world.copy}</p><span class="exhibit-caption">From the {world.name} collection</span></div>
-  <figure class="world-art"><Artwork id={world.art} alt={world.alt}/><figcaption>{world.piece}<span>Authentic completed mosaic</span></figcaption></figure>
+  <figure class="world-art"><div class="arched-exhibit"><Artwork id={world.art} alt={world.alt}/><Decoration id="world-frame" class="world-frame" sizes="(max-width:760px) 84vw, 480px"/></div><figcaption>{world.piece}<span>Authentic completed mosaic</span></figcaption></figure>
  </section>)}</div>
- <div class="exhibition-divider" aria-hidden="true"><span></span></div>
+ <div class="exhibition-divider" aria-hidden="true"><Decoration id="section-divider" sizes="(max-width:760px) 92vw, 760px"/></div>
  <FinishComparison/>
- <aside class="review-boundary"><p class="eyebrow">Private visual review</p><p>This first pass covers the hero structure, three worlds and finish comparison. Gameplay storytelling, modes, the full gallery and final download section follow visual approval. No trailer or install action is enabled before verification.</p></aside>
- <footer class="exhibition-footer"><a href={config.links.studio}><img src={url('assets/branding/velvet-and-pixel-wordmark.png')} width="788" height="224" alt="Velvet & Pixel"/></a><p>Beauty, one gem at a time.</p><nav aria-label="Information"><a href={url('support/')}>Support</a><a href={url('privacy/')}>Privacy</a><a href={url('press/')}>Press resources</a></nav><small>© {new Date().getUTCFullYear()} Velvet &amp; Pixel</small></footer>
+ <aside class="review-boundary"><p class="eyebrow">Private visual review</p><p>This review presents the approved floral artwork, three framed worlds and authentic finish comparison. Gameplay storytelling, modes, the full gallery and final download section follow visual approval. No trailer or install action is enabled before verification.</p></aside>
+ <footer class="exhibition-footer"><Decoration id="footer-ornament" class="footer-ornament" sizes="(max-width:760px) 90vw, 720px"/><a href={config.links.studio}><img src={url('assets/branding/velvet-and-pixel-wordmark.png')} width="788" height="224" alt="Velvet & Pixel"/></a><p>Beauty, one gem at a time.</p><nav aria-label="Information"><a href={url('support/')}>Support</a><a href={url('privacy/')}>Privacy</a><a href={url('press/')}>Press resources</a></nav><small>© {new Date().getUTCFullYear()} Velvet &amp; Pixel</small></footer>
 </div>
 <script>
  const toggle=document.querySelector<HTMLButtonElement>('.menu-toggle'),menu=document.querySelector<HTMLDialogElement>('#exhibition-menu');

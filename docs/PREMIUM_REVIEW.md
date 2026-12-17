@@ -1,3 +1,11 @@
+# Current decorative implementation review — December 17
+
+All eight approved decorative masters have now arrived and are integrated. This supersedes the missing-artwork dependency below, which is retained as historical context. Separate left/right flowers overlay the borderless mosaic background; the supplied Gilded Gem Mosaics wordmark is composed with accessible heading text alternative. The arched frame is shared by all three authentic, uncropped world artwork placements. Approved divider, footer ornament and text-free button art are used with live HTML link labels. Seven finish controls use authentic renderer thumbnails, replacing illustrative CSS swatches. No game artwork is recolored, generated or distorted.
+
+Exact source hashes, dimensions and optimized versioned paths: `src/data/decorative-media.json`. Full masters remain unchanged in the approved Marketing HQ Drive folder and private workspace inventory. `src/data/preview-media.json` retains the existing verified game exports. Production publication and game release remain disabled. This is the existing first visual review scope; remaining homepage sections still follow owner execution acceptance.
+
+## Historical first-review record
+
 # Premium exhibition — first visual review
 
 Scope is bounded to the desktop/mobile hero, three contrasting world compositions and the real seven-finish Moonlit Dragon comparison. Do not proceed to the remaining gameplay, modes, full gallery or final download sections before owner visual acceptance.

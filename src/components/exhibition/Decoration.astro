@@ -1,0 +1,9 @@
+---
+import media from '../../data/decorative-media.json';
+import {url} from '../../data/site';
+const {id,alt='',class:className='',eager=false,sizes='100vw'}=Astro.props;
+const asset=media.assets.find(a=>a.id===id);
+if(!asset)throw new Error('Missing approved decoration: '+id);
+const largest=asset.derivatives.at(-1)!;
+---
+<img class={className} src={url(largest.path)} srcset={asset.derivatives.map(d=>`${url(d.path)} ${d.width}w`).join(', ')} sizes={sizes} width={largest.width} height={largest.height} alt={alt} loading={eager?'eager':'lazy'} decoding="async" fetchpriority={eager?'high':'auto'}/>

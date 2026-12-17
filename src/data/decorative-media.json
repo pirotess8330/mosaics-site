@@ -1,0 +1,199 @@
+{
+  "version": 1,
+  "approval": "Owner-approved decorative artwork; website execution pending review",
+  "assets": [
+    {
+      "id": "floral-left",
+      "sourceFilename": "floral-left.webp",
+      "sourceSha256": "4dcd33d17ac31127f88a75864841195500668b15f67122c3f3146c44f5c0c52d",
+      "sourceDimensions": [
+        1024,
+        1535
+      ],
+      "derivatives": [
+        {
+          "path": "assets/decorations/floral-left-v1-480.webp",
+          "width": 480,
+          "height": 720,
+          "bytes": 154972,
+          "sha256": "2310fbb65c33b3f460039d89e0ca1a994733fc1c240dfd580794639fb65e2188"
+        },
+        {
+          "path": "assets/decorations/floral-left-v1-960.webp",
+          "width": 960,
+          "height": 1439,
+          "bytes": 479006,
+          "sha256": "becc2d94d48cf4d03cf74fd9ac4b1c23191f67bf68775e1619c729cb70a33a91"
+        }
+      ]
+    },
+    {
+      "id": "title-wordmark",
+      "sourceFilename": "title-wordmark.webp",
+      "sourceSha256": "1b4365bf3cc381759b3a8266b22f9d68659258346c2dc771517b9116b0ff8263",
+      "sourceDimensions": [
+        720,
+        195
+      ],
+      "derivatives": [
+        {
+          "path": "assets/decorations/title-wordmark-v1-720.webp",
+          "width": 720,
+          "height": 195,
+          "bytes": 45582,
+          "sha256": "42c094ca52a2295a2a63c06ad2987b52cfd233db089e3fd6149aac9d12d3dd98"
+        }
+      ]
+    },
+    {
+      "id": "floral-right",
+      "sourceFilename": "floral-right.webp",
+      "sourceSha256": "2572ab3c6acf60dbf5942bedc773b576c2ba7eb29bd978a8839ef93643bcae8e",
+      "sourceDimensions": [
+        1024,
+        1535
+      ],
+      "derivatives": [
+        {
+          "path": "assets/decorations/floral-right-v1-480.webp",
+          "width": 480,
+          "height": 720,
+          "bytes": 179346,
+          "sha256": "734a75990afe0902ba4ac614dd2d3ac79a71bd8fa82198d2210036f624bdd765"
+        },
+        {
+          "path": "assets/decorations/floral-right-v1-960.webp",
+          "width": 960,
+          "height": 1439,
+          "bytes": 546728,
+          "sha256": "a3031e2481b3f94aa3108874f80be8f0622446c0fd9ca85f08099cbebe60cbfd"
+        }
+      ]
+    },
+    {
+      "id": "section-divider",
+      "sourceFilename": "section-divider.webp",
+      "sourceSha256": "1550636c053c00772f473e4824d25c7aef6ec769e7db7de2b48d52b611dbd231",
+      "sourceDimensions": [
+        2172,
+        724
+      ],
+      "derivatives": [
+        {
+          "path": "assets/decorations/section-divider-v1-720.webp",
+          "width": 720,
+          "height": 240,
+          "bytes": 71754,
+          "sha256": "d95fe3b5d5bdf64259d490c7b600546d8b5f30749fa327c2f4431308363c77b9"
+        },
+        {
+          "path": "assets/decorations/section-divider-v1-1440.webp",
+          "width": 1440,
+          "height": 480,
+          "bytes": 235608,
+          "sha256": "a51713db734a0b3df1807faa06159408bd92e5b2e2fcf4546ad547cf4f241560"
+        }
+      ]
+    },
+    {
+      "id": "world-frame",
+      "sourceFilename": "world-frame.webp",
+      "sourceSha256": "358c243ab97a510e4e4e5faa3bacccbc4152e7ebd9adb44262240e8948d7a0b6",
+      "sourceDimensions": [
+        1024,
+        1536
+      ],
+      "derivatives": [
+        {
+          "path": "assets/decorations/world-frame-v1-480.webp",
+          "width": 480,
+          "height": 720,
+          "bytes": 99604,
+          "sha256": "ee38a2a0a7be36050bba3b6c0cd39a94cda31b5e58de32bbe5d270fc702f2ae4"
+        },
+        {
+          "path": "assets/decorations/world-frame-v1-960.webp",
+          "width": 960,
+          "height": 1440,
+          "bytes": 317130,
+          "sha256": "ceb7f7fdcf9307bb9362c703585805f14de3827d056ed550ecde06ee9ac840fc"
+        }
+      ]
+    },
+    {
+      "id": "button-background",
+      "sourceFilename": "button-background.webp",
+      "sourceSha256": "4414a5227d0e749ba9ec604dd1c4e1d9c01eb2fe10b01e2799f087ff37a1ff50",
+      "sourceDimensions": [
+        2172,
+        724
+      ],
+      "derivatives": [
+        {
+          "path": "assets/decorations/button-background-v1-720.webp",
+          "width": 720,
+          "height": 240,
+          "bytes": 75560,
+          "sha256": "a66bc7cd71c69c128fc0069e76f2bfb4b9740f47e701e04ce1431ecf3a393831"
+        },
+        {
+          "path": "assets/decorations/button-background-v1-1440.webp",
+          "width": 1440,
+          "height": 480,
+          "bytes": 243932,
+          "sha256": "8f057c05fba515d8adf55f059cda9f1de2c3ad9a250a8a605d34e8693f082111"
+        }
+      ]
+    },
+    {
+      "id": "mosaic-background",
+      "sourceFilename": "mosaic-background.webp",
+      "sourceSha256": "f25c7c0fb5265e1f6fb8f25337e4eb2836e77cafd7dda49ee3cfa91a8a3c1510",
+      "sourceDimensions": [
+        1232,
+        711
+      ],
+      "derivatives": [
+        {
+          "path": "assets/decorations/mosaic-background-v1-640.webp",
+          "width": 640,
+          "height": 369,
+          "bytes": 126172,
+          "sha256": "46811135f114ceb1e0e511f4dbfd3900264f85f857af2e22dc6ad1687561b224"
+        },
+        {
+          "path": "assets/decorations/mosaic-background-v1-1232.webp",
+          "width": 1232,
+          "height": 711,
+          "bytes": 344674,
+          "sha256": "8b5707bdce260fa5ec4c0e6ab7fd53771147cc842071f28c4f1412aa0a56e497"
+        }
+      ]
+    },
+    {
+      "id": "footer-ornament",
+      "sourceFilename": "footer-ornament.webp",
+      "sourceSha256": "dde75b2b9f0e43fd935b53e911cd91085d97ae19ee57b2c36633f5322e1f42f3",
+      "sourceDimensions": [
+        2172,
+        724
+      ],
+      "derivatives": [
+        {
+          "path": "assets/decorations/footer-ornament-v1-720.webp",
+          "width": 720,
+          "height": 240,
+          "bytes": 52504,
+          "sha256": "0b29fddba8357a276cdf947a34e9dfb1d7f702058684b96092ef4c2ee99cae19"
+        },
+        {
+          "path": "assets/decorations/footer-ornament-v1-1440.webp",
+          "width": 1440,
+          "height": 480,
+          "bytes": 166216,
+          "sha256": "91f543a1585437427c62189d618ead6bc86284baee8269b9dedd1170fadef034"
+        }
+      ]
+    }
+  ]
+}
