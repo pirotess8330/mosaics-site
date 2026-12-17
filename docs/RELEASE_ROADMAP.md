@@ -59,3 +59,7 @@ Owner screenshot showed the negative horizontal offsets clipped the approved flo
 
 ## Mobile floral title composition — rendered correction
 The previous small arrangements beside the availability controls were rejected. Repositioned complete arrangements as larger upper-corner title framing (30vw, 150px maximum, positive6px insets), with the wordmark at68% width and supporting copy/controls below the flowers. No detached lower panel. Actual390px browser capture inspected; existing menu/finish/Axe suite passes. Added geometry regressions requiring full flowers inside the viewport, above supporting copy and a compact phone hero. Unrelated desktop/worlds/media and Coming Soon/publication gates retained.
+
+
+## Mobile menu destination repair
+Reproduced owner report with actual menu-link clicks: Worlds hash changed but the section remained671px below the viewport because dialog close returned focus to the top Menu control. Mobile links now close the modal, release scroll locking, then focus and scroll the selected section in the next frame. Close/Escape still returns focus to the menu trigger using preventScroll. Hash/history, native desktop anchors, publication and release gates remain intact. Browser regression now clicks all Game/Worlds/Gem finishes links and checks hash, actual target position, dialog closure and target focus rather than just opening/closing the menu.

@@ -26,6 +26,44 @@ import '../../styles/exhibition.css';
  <footer class="exhibition-footer"><Decoration id="footer-ornament" class="footer-ornament" sizes="(max-width:760px) 90vw, 720px"/><a href={config.links.studio}><img src={url('assets/branding/velvet-and-pixel-wordmark.png')} width="788" height="224" alt="Velvet & Pixel"/></a><p>Beauty, one gem at a time.</p><nav aria-label="Information"><a href={url('support/')}>Support</a><a href={url('privacy/')}>Privacy</a><a href={url('press/')}>Press resources</a></nav><small>© {new Date().getUTCFullYear()} Velvet &amp; Pixel</small></footer>
 </div>
 <script>
- const toggle=document.querySelector<HTMLButtonElement>('.menu-toggle'),menu=document.querySelector<HTMLDialogElement>('#exhibition-menu');
- if(toggle&&menu){const close=()=>menu.close();toggle.addEventListener('click',()=>{menu.showModal();toggle.setAttribute('aria-expanded','true');document.body.classList.add('menu-open');menu.querySelector<HTMLButtonElement>('button')?.focus();});menu.querySelector('button')?.addEventListener('click',close);menu.querySelectorAll('a').forEach(a=>a.addEventListener('click',close));menu.addEventListener('close',()=>{toggle.setAttribute('aria-expanded','false');document.body.classList.remove('menu-open');toggle.focus();});}
+ const toggle=document.querySelector<HTMLButtonElement>('.menu-toggle');
+ const menu=document.querySelector<HTMLDialogElement>('#exhibition-menu');
+ if(toggle&&menu){
+  let destination:HTMLElement|null=null;
+  let destinationHash='';
+  const close=()=>menu.close();
+  toggle.addEventListener('click',()=>{
+   menu.showModal();
+   toggle.setAttribute('aria-expanded','true');
+   document.body.classList.add('menu-open');
+   menu.querySelector<HTMLButtonElement>('button')?.focus();
+  });
+  menu.querySelector('button')?.addEventListener('click',close);
+  menu.querySelectorAll<HTMLAnchorElement>('a[href^="#"]').forEach(link=>{
+   link.addEventListener('click',event=>{
+    const target=document.getElementById(link.hash.slice(1));
+    if(!target)return;
+    event.preventDefault();
+    destination=target;
+    destinationHash=link.hash;
+    close();
+   });
+  });
+  menu.addEventListener('close',()=>{
+   toggle.setAttribute('aria-expanded','false');
+   document.body.classList.remove('menu-open');
+   const target=destination,hash=destinationHash;
+   destination=null;
+   destinationHash='';
+   if(target){
+    // Complete navigation after the dialog releases focus and scroll locking.
+    requestAnimationFrame(()=>{
+     if(location.hash!==hash)history.pushState(null,'',hash);
+     target.setAttribute('tabindex','-1');
+     target.focus({preventScroll:true});
+     target.scrollIntoView({block:'start',behavior:'auto'});
+    });
+   }else toggle.focus({preventScroll:true});
+  });
+ }
 </script>
