@@ -59,4 +59,13 @@
 }
 /* Blend the supplied RGB wordmark's black field into the real scene. */
 .hero-copy{z-index:auto}.hero-copy h1{mix-blend-mode:screen}.hero-copy h1 img{mix-blend-mode:normal}
-@media(max-width:760px){.floral-hero{min-height:720px}.hero-atmosphere .hero-floral{width:43vw;bottom:0}.hero-floral.floral-left{left:-2%}.hero-floral.floral-right{right:-2%}}
+/* Phone hero: flowers frame the message instead of occupying a second panel. */
+@media(max-width:760px){
+ .floral-hero{min-height:0;padding:34px 20px 32px}
+ .hero-atmosphere .hero-floral{width:46vw;max-width:235px;top:45px;bottom:auto;transform:none}
+ .hero-floral.floral-left{left:-20%}.hero-floral.floral-right{right:-20%}
+ .hero-copy .hero-description{max-width:245px;margin:0 auto 14px}
+ .hero-copy .hero-tagline{font-size:clamp(1.35rem,6.4vw,1.8rem)}
+ .hero-copy h1{margin:20px auto}
+ .hero-atmosphere:after{background:radial-gradient(ellipse at 50% 45%,#100a25db,#100a254d 70%),linear-gradient(0deg,#110c24,transparent 35%)}
+}
